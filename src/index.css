@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Study Planner Design System
+   A calming, encouraging palette with sage greens and warm neutrals
+   All colors in HSL
+*/
+
+@layer base {
+  :root {
+    /* Core backgrounds - warm cream tones */
+    --background: 40 33% 97%;
+    --foreground: 150 10% 15%;
+
+    /* Card - slightly warmer white */
+    --card: 40 40% 99%;
+    --card-foreground: 150 10% 15%;
+
+    /* Popover */
+    --popover: 40 40% 99%;
+    --popover-foreground: 150 10% 15%;
+
+    /* Primary - sage green */
+    --primary: 150 35% 40%;
+    --primary-foreground: 40 40% 99%;
+
+    /* Secondary - soft sage */
+    --secondary: 150 20% 90%;
+    --secondary-foreground: 150 25% 30%;
+
+    /* Muted - warm gray */
+    --muted: 40 15% 92%;
+    --muted-foreground: 150 5% 45%;
+
+    /* Accent - soft teal */
+    --accent: 170 30% 88%;
+    --accent-foreground: 170 35% 25%;
+
+    /* Motivation highlight - warm amber */
+    --motivation: 35 80% 55%;
+    --motivation-foreground: 35 50% 20%;
+
+    /* Destructive */
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 150 15% 88%;
+    --input: 150 15% 88%;
+    --ring: 150 35% 40%;
+
+    --radius: 0.75rem;
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(150 10% 50% / 0.1);
+    --shadow-hover: 0 8px 30px -4px hsl(150 10% 50% / 0.15);
+
+    /* Sidebar */
+    --sidebar-background: 40 30% 96%;
+    --sidebar-foreground: 150 10% 25%;
+    --sidebar-primary: 150 35% 40%;
+    --sidebar-primary-foreground: 40 40% 99%;
+    --sidebar-accent: 150 20% 90%;
+    --sidebar-accent-foreground: 150 25% 30%;
+    --sidebar-border: 150 15% 88%;
+    --sidebar-ring: 150 35% 40%;
+  }
+
+  .dark {
+    --background: 150 15% 10%;
+    --foreground: 40 30% 95%;
+
+    --card: 150 12% 14%;
+    --card-foreground: 40 30% 95%;
+
+    --popover: 150 12% 14%;
+    --popover-foreground: 40 30% 95%;
+
+    --primary: 150 40% 50%;
+    --primary-foreground: 150 15% 10%;
+
+    --secondary: 150 15% 20%;
+    --secondary-foreground: 40 30% 90%;
+
+    --muted: 150 12% 18%;
+    --muted-foreground: 40 15% 60%;
+
+    --accent: 170 25% 22%;
+    --accent-foreground: 170 30% 85%;
+
+    --motivation: 35 70% 50%;
+    --motivation-foreground: 35 80% 90%;
+
+    --destructive: 0 55% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 12% 20%;
+    --input: 150 12% 20%;
+    --ring: 150 40% 50%;
+
+    --sidebar-background: 150 15% 8%;
+    --sidebar-foreground: 40 30% 90%;
+    --sidebar-primary: 150 40% 50%;
+    --sidebar-primary-foreground: 150 15% 10%;
+    --sidebar-accent: 150 12% 16%;
+    --sidebar-accent-foreground: 40 30% 90%;
+    --sidebar-border: 150 12% 18%;
+    --sidebar-ring: 150 40% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Fraunces', serif;
+  }
+  
+  .font-body {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-hover {
+    box-shadow: var(--shadow-hover);
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+    opacity: 0;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
