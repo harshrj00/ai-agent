@@ -8,13 +8,12 @@ const Hero = () => {
       </div>
       
       <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground">
-        Study Smarter,{" "}
-        <span className="text-primary">Not Harder</span>
+        YOUR AI,{" "}
+        <span className="text-primary">STUDY BUDDY 🤜🏻🤛🏻</span>
       </h1>
       
       <p className="text-lg text-muted-foreground max-w-xl mx-auto leading-relaxed">
-        Your friendly AI study companion that creates personalized, 
-        stress-free study plans. Because every student deserves a clear path to success.
+        Your friendly AI agent that understands your study goal, break it into steps, use tools, and gives you the best study plan in minimal efforts.
       </p>
       
       <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground pt-2">

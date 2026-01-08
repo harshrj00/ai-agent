@@ -214,13 +214,12 @@ const StudyPlanDisplay = ({ plan, subjects, onReset, progress, onToggleTask, exa
 
       <Card className="border-0 shadow-soft bg-gradient-to-r from-primary/5 to-accent/5 mt-8">
         <CardContent className="p-6 text-center">
-          <Sparkles className="h-8 w-8 text-primary mx-auto mb-3" />
+          
           <h3 className="font-display text-lg text-foreground mb-2">
-            You've got this!
+            
           </h3>
           <p className="text-muted-foreground text-sm max-w-md mx-auto">
-            Remember: consistency beats intensity. Stick to your plan, take your
-            breaks, and trust the process. Good luck with your exams! 🌟
+           BEST OF LUCK!
           </p>
         </CardContent>
       </Card>
